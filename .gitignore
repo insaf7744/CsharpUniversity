@@ -1,41 +1,7 @@
-## .NET / C#
 bin/
 obj/
 *.user
-*.suo
-*.userosscache
-*.sln.docstates
-*.userprefs
-
-## Build results
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
-build/
-bld/
-
-## NuGet
-*.nupkg
-**/packages/*
-*.nuget.props
-*.nuget.targets
-project.lock.json
-project.fragment.lock.json
-artifacts/
-
-## Visual Studio / Rider
 .vs/
 .idea/
-*.resharper*
-_ReSharper*/
-
-## OS files
 .DS_Store
-Thumbs.db
-
-## Misc
-*.log
-*.tmp
-*.bak
-*.swp
+*.suo
